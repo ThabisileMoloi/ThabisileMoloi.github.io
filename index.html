@@ -64,6 +64,8 @@ section { border-top: 1px solid var(--line); margin-top: 3.5rem; padding-top: 2r
 .entry { margin-bottom: 1.75rem; }
 .entry p { margin: 0; color: var(--muted); }
 .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 0.25rem; }
+.entry img { display: block; width: 100%; height: auto; margin-top: 1rem; border: 1px solid var(--line); border-radius: 10px; }
+.entry .project-link { margin-top: 0.75rem; }
 .skills { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .skills li { border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.85rem; font-size: 0.95rem; }
 footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
@@ -124,8 +126,10 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line
       <p>A web-based land, Permission to Occupy and council administration system using React, TypeScript, Supabase and PostgreSQL, with role-based access and QR-code verification of Permission to Occupy documents.</p>
     </div>
     <div class="entry">
-      <h3>UL Banking Application with Fraud Monitoring</h3>
-      <p>A secure web banking platform with transfers, voucher purchases and real-time fraud monitoring, using React, Node.js, Express, PostgreSQL and JWT authentication.</p>
+      <h3>Wait List Dashboard (Power BI)</h3>
+      <p>An interactive Power BI dashboard analysing hospital wait lists by case type, specialty and age group, with a monthly trend view and a detailed filterable table.</p>
+      <a href="https://github.com/ThabisileMoloi/powerbi-wait-list-dashboard"><img src="powerbi-dashboard.png" alt="Power BI wait list dashboard showing total wait list, case type split, wait time bands by age profile, top specialties and a monthly trend" loading="lazy"></a>
+      <p class="project-link"><a href="https://github.com/ThabisileMoloi/powerbi-wait-list-dashboard">View the project on GitHub</a></p>
     </div>
   </section>
 
