@@ -3,155 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thabisile Moloi | Data Analyst</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --primary: #1F4E78;
-            --accent: #FFD700;
-            --bg: #F8F9FA;
-            --text: #333333;
-            --text-light: #666666;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Inter', sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.6; }
-        
-        /* Navigation */
-        nav { background: #fff; padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
-        .logo { font-size: 1.5em; font-weight: 700; color: var(--primary); }
-        .nav-links a { margin-left: 30px; text-decoration: none; color: var(--text); font-weight: 600; transition: color 0.3s; }
-        .nav-links a:hover { color: var(--primary); }
-
-        /* Hero Section (With Photo) */
-        .hero { display: flex; align-items: center; justify-content: center; padding: 100px 20px; background: linear-gradient(135deg, #ffffff 0%, #F8F9FA 100%); gap: 50px; }
-        .hero-photo { width: 250px; height: 250px; border-radius: 50%; object-fit: cover; border: 5px solid var(--primary); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
-        .hero-text { max-width: 600px; text-align: left; }
-        .hero-text h1 { font-size: 3.5em; color: var(--primary); margin-bottom: 20px; font-weight: 700; }
-        .hero-text p { font-size: 1.2em; color: var(--text-light); margin-bottom: 40px; }
-        .btn { display: inline-block; padding: 12px 30px; background-color: var(--primary); color: #fff; text-decoration: none; border-radius: 5px; font-weight: 600; transition: background 0.3s; }
-        .btn:hover { background-color: #143652; }
-        .btn-accent { background-color: var(--accent); color: var(--primary); }
-        .btn-accent:hover { background-color: #e6c200; }
-
-        /* Section Styling */
-        section { padding: 80px 20px; max-width: 1200px; margin: 0 auto; }
-        .section-title { text-align: center; font-size: 2.5em; color: var(--primary); margin-bottom: 50px; }
-        
-        /* Project Card */
-        .project-card { background: #fff; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); overflow: hidden; display: flex; flex-direction: column; margin-bottom: 30px; transition: transform 0.3s; }
-        .project-card:hover { transform: translateY(-5px); }
-        .project-content { padding: 40px; }
-        .project-title { font-size: 1.8em; color: var(--primary); margin-bottom: 15px; }
-        .project-desc { color: var(--text-light); margin-bottom: 20px; }
-        .tech-stack { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 25px; }
-        .tech-tag { background: #E9ECEF; color: var(--text); padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 600; }
-        .project-links { display: flex; gap: 15px; flex-wrap: wrap; }
-        .project-links .btn { font-size: 0.9em; padding: 10px 20px; }
-
-        /* Footer */
-        footer { background: var(--primary); color: #fff; text-align: center; padding: 40px 20px; margin-top: 50px; }
-        footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
-        footer a:hover { text-decoration: underline; }
-
-        /* Mobile Responsiveness */
-        @media (max-width: 768px) {
-            .hero { flex-direction: column; text-align: center; padding: 50px 20px; }
-            .hero-text { text-align: center; }
-            .hero-text h1 { font-size: 2.5em; }
-            nav { padding: 20px; flex-direction: column; gap: 15px; }
-            .nav-links a { margin: 0 10px; }
-        }
-    </style>
+    <title>Thabisile Moloi | Computer Science</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- Navigation -->
-    <nav>
-        <div class="logo">Thabisile Moloi</div>
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="hero" id="about">
-        <!-- Your Photo -->
-        <img src="photo.jpg" alt="Thabisile Moloi" class="hero-photo">
-        
-        <div class="hero-text">
-            <h1>Data Analyst & Developer</h1>
-            <p>I specialize in turning complex, raw data into actionable insights and interactive web applications. Proficient in Python, Machine Learning, and Data Visualization.</p>
-            <a href="#projects" class="btn btn-accent">View My Work</a>
-        </div>
+    <header>
+        <img src="photo.jpg" alt="Thabisile Moloi" class="profile-pic">
+        <h1>Thabisile Moloi</h1>
+        <p>Computer Science Student & Data Analyst</p>
     </header>
 
-    <!-- Projects Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Welcome to my portfolio. I am passionate about data analysis, software development, and using technology to solve real-world problems.</p>
+    </section>
+
     <section id="projects">
-        <h2 class="section-title">Featured Projects</h2>
+        <h2>Projects</h2>
         
-        <!-- SA Labour Dashboard Project -->
-        <div class="project-card">
-            <div class="project-content">
-                <h3 class="project-title">South Africa Labour Market Dashboard</h3>
-                <p class="project-desc">
-                    An interactive, full-stack data web application analyzing the Quarterly Labour Force Survey (QLFS) 2025 Q3. This project processes over 30,000 rows of raw, weighted Stats SA microdata to visualize the unemployment crisis. It features dynamic filtering by demographics and a Scikit-Learn Linear Regression model to forecast future youth unemployment trends.
-                </p>
-                
-                <div class="tech-stack">
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Pandas</span>
-                    <span class="tech-tag">Scikit-Learn</span>
-                    <span class="tech-tag">Streamlit</span>
-                    <span class="tech-tag">Plotly</span>
-                </div>
-
-                <div class="project-links">
-                    <a href="https://sa-labour-dashboard.streamlit.app" target="_blank" class="btn">🚀 View Live App</a>
-                    <a href="https://github.com/ThabisileMoloi/sa-data-dashboard" target="_blank" class="btn" style="background-color: #333;">💻 View GitHub Repo</a>
-                </div>
-            </div>
+        <div class="project">
+            <h3>Power BI Dashboard</h3>
+            <img src="powerbi-dashboard.png" alt="Power BI Dashboard" style="max-width: 100%; height: auto;">
+            <p>A comprehensive dashboard analyzing business metrics and trends.</p>
         </div>
         
-        <!-- Power BI Project -->
-        <div class="project-card">
-            <div class="project-content">
-                <h3 class="project-title">Power BI Dashboard</h3>
-                <p class="project-desc">
-                    A comprehensive Power BI dashboard analyzing key business metrics and trends. This project focuses on data modeling, interactive reporting, and generating actionable business insights.
-                </p>
-                
-                <div class="tech-stack">
-                    <span class="tech-tag">Power BI</span>
-                    <span class="tech-tag">Data Modeling</span>
-                    <span class="tech-tag">DAX</span>
-                </div>
-
-                <div class="project-links">
-                    <!-- Add a link to your Power BI project if you have one! -->
-                    <a href="#" class="btn" style="background-color: #F2C811; color: #333;">View Details</a>
-                </div>
-            </div>
-        </div>
-
+        <!-- You can add more projects here later -->
+        
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" style="text-align: center; background: #fff; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
-        <h2 class="section-title">Get In Touch</h2>
-        <p style="color: var(--text-light); margin-bottom: 30px;">I am currently open to new opportunities and collaborations. Feel free to reach out!</p>
-        <div class="project-links" style="justify-content: center;">
-            <a href="mailto:moloithabisile75@gmail.com" class="btn">Email Me</a>
-            <a href="https://github.com/ThabisileMoloi" target="_blank" class="btn" style="background-color: #333;">GitHub</a>
-            <a href="https://www.linkedin.com/in/thabisile-moloi-a74ba5367/" target="_blank" class="btn" style="background-color: #0077B5;">LinkedIn</a>
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer>
-        <p>&copy; 2025 Thabisile Moloi. Built with HTML, CSS, and hosted on GitHub Pages.</p>
+        <p>Contact me at: <a href="mailto:moloithabisile75@gmail.com">moloithabisile75@gmail.com</a></p>
+        <p>
+            <a href="https://github.com/ThabisileMoloi">GitHub</a> | 
+            <a href="https://www.linkedin.com/in/thabisile-moloi-a74ba5367/">LinkedIn</a>
+        </p>
     </footer>
-
 </body>
 </html>
